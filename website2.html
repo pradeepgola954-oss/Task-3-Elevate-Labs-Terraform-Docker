@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Application 2 | Elevate Labs</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: #bfdbfe;
+        }
+
+        nav {
+            background: #1e40af;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .welcome {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .welcome h2 {
+            color: #1d4ed8;
+            margin-bottom: 15px;
+        }
+
+        .welcome p {
+            line-height: 1.7;
+            color: #475569;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+        }
+
+        .card h3 {
+            color: #1e40af;
+            margin-bottom: 12px;
+        }
+
+        .status {
+            color: #15803d;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            header h1 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Elevate Labs</h1>
+        <p>Application 2 - DevOps Infrastructure Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <section class="welcome">
+            <h2>Welcome to Application 2!</h2>
+
+            <p>
+                This is my second web application deployed using
+                Terraform, Docker, and Nginx.
+                This project demonstrates how multiple applications
+                can run independently using separate Docker containers.
+            </p>
+        </section>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Terraform</h3>
+                <p>Infrastructure as Code</p>
+                <p class="status">Active</p>
+            </div>
+
+            <div class="card">
+                <h3>Docker</h3>
+                <p>Container Platform</p>
+                <p class="status">Running</p>
+            </div>
+
+            <div class="card">
+                <h3>Nginx</h3>
+                <p>Web Server</p>
+                <p class="status">Online</p>
+            </div>
+
+            <div class="card">
+                <h3>Application 2</h3>
+                <p>Port: 8082</p>
+                <p class="status">Deployed</p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Elevate Labs | Terraform & Docker Project</p>
+        <p>Application 2 Successfully Deployed!</p>
+    </footer>
+
+</body>
+</html>
